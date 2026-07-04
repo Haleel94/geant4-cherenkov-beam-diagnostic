@@ -1,0 +1,21 @@
+### Required to see trajectories ###
+/tracking/storeTrajectory 1
+
+/vis/open OGL 600x600
+/vis/viewer/set/style surface
+/vis/scene/create
+/vis/scene/add/volume
+/vis/scene/add/axes 0 0 0 1 m
+
+### Show tracks ###
+/vis/scene/add/trajectories smooth
+/vis/modeling/trajectories/create/drawByCharge true
+/vis/modeling/trajectories/drawByCharge-0/setLineWidth 3
+
+### Show hits ###
+/vis/scene/add/hits
+
+/vis/enable
+
+
+

@@ -1,0 +1,32 @@
+# Build folders
+build/
+bin/
+lib/
+
+# CMake / Geant4 build files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Compiled files
+*.o
+*.so
+*.a
+*.out
+
+# Output files
+*.root
+*.tmp
+*.log
+
+# Editor files
+*~
+*.swp
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
